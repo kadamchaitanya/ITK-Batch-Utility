@@ -1,0 +1,8 @@
+﻿  Bom.cxx
+  create_item.cxx
+  ITK_Login.cxx
+  Qery.cxx
+  Generating Code...
+itk_main.obj : warning LNK4099: PDB 'vc160.pdb' was not found with 'itk_main.obj' or at 'C:\Users\Admin\source\repos\ITK_program\x64\Debug\vc160.pdb'; linking object as if no debug info
+LINK : warning LNK4098: defaultlib 'MSVCRTD' conflicts with use of other libs; use /NODEFAULTLIB:library
+  ITK_program.vcxproj -> C:\Users\Admin\source\repos\ITK_program\x64\Debug\ITK_program.exe
